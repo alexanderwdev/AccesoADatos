@@ -8,7 +8,6 @@ import jakarta.persistence.Column;
 @Entity
 @Table(name = "libro")
 public class Libro {
-
     @Id
     private Integer id;
 
@@ -17,11 +16,8 @@ public class Libro {
     @Column(name = "anio_publicacion")
     private Integer anioPublicacion;
 
-    // Constructor vacío
-    public Libro() {
-    }
+    public Libro() { }
 
-    // Getters
     public Integer getId() {
         return id;
     }

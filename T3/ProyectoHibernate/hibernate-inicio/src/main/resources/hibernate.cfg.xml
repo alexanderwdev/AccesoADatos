@@ -14,7 +14,7 @@
         </property>
 
         <property name="hibernate.connection.url">
-            jdbc:mysql://localhost:3307/hibernate
+            jdbc:mysql://localhost:3307/hibernate_inicio
         </property>
 
         <property name="hibernate.connection.username">
@@ -31,16 +31,13 @@
         </property>
 
         <!-- Crear o actualizar tablas -->
-        <property name="hibernate.hbm2ddl.auto">
-            update
-        </property>
-
+        <property name="hibernate.hbm2ddl.auto">validate</property>
         <!-- Mostrar consultas SQL -->
         <property name="hibernate.show_sql">true</property>
         <property name="hibernate.format_sql">true</property>
 
         <!-- Entidades -->
-        <mapping class="com.ejemplo.Usuario"/>
+        <mapping class="com.ejemplo.entidades.Libro"/>
 
     </session-factory>
 
