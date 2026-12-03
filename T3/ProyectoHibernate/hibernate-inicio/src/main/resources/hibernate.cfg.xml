@@ -38,6 +38,7 @@
 
         <!-- Entidades -->
         <mapping class="com.ejemplo.entidades.Libro"/>
+        <mapping class="com.ejemplo.entidades.Capitulo"/>
 
     </session-factory>
 
